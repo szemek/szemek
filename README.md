@@ -8,5 +8,5 @@ Tips for recruiters:
 * Interested in AWS, DevOps, big data.
 * Don't send me cold emails, use [LinkedIn messages](https://www.linkedin.com/in/przemyslawdabek/).
 * I prefer informal communication without Mr/Sir/Pan.
-* UoP (umowa o pracę / contract of employment) only.
+* UoP (umowa o pracę / contract of employment) preferred.
 * Please send job offers with salary ranges.
